@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic Hero Section",
+  "description": "A fullscreen single-page hero section with a custom fading loop video background, sleek animations, and high-quality typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
